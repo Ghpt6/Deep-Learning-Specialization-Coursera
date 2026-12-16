@@ -1,3 +1,3 @@
 # 补充资料
 
-请从[此处](https://drive.google.com/drive/folders/1sGt88J0Fhpt9xZzCiYObJGol_O6Yyf2u?usp=drive_link)下载所有文件和文件夹，并将它们放在当前实验目录（本 README 所在目录）中。
+运行仓库根目录下的安装脚本即可自动获取本实验所需的资料。如需手动获取，请从 [Google Drive](https://drive.google.com/drive/folders/1sGt88J0Fhpt9xZzCiYObJGol_O6Yyf2u?usp=drive_link) 下载该文件夹中的全部内容，按原有目录结构放到本 README 所在的目录下。

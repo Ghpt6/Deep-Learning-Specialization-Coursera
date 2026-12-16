@@ -1,5 +1,5 @@
-# Confusing Output from the AutoGrader
-For the next assignment of this week you might come across an error-like output from the AutoGrader (the software that grades your assignment), but also pass your assignment. In that particular scenerio, you can ignore the output, pat yourself on the back and move on to Course 2!
+# 作业已经通过，为什么自动评分器还会提示超时？
 
-The reason for getting that output is that the AutoGrader has an alloted time for each cell before it declares timeout. If there is any cell in the assignment notebook that takes longer it gives that error-like message. Fortunately, our test results for the assignment do not rely on any such cells, which is why you might see the error, but also get points for your work in the assignment.
+在本周的下一份作业中，你可能会遇到这种情况。自动评分器（AutoGrader）显示了类似报错的超时提示，但评分结果却是通过。**如果作业已经通过，可以忽略这条超时提示，继续学习第 2 门课。**
 
+自动评分器为每个单元格设定了运行时限。只要某个单元格运行超时，就会出现提示。这份作业中，可能超时的单元格并不影响评分测试，因此即使看到提示，你仍然可以正常得分。

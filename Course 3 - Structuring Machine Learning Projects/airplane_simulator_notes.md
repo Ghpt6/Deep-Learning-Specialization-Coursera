@@ -1,11 +1,13 @@
-# Machine Learning Flight Simulator (Introduction to the Quizzes)
+# 机器学习的“飞行模拟器”——测验介绍
 
-To help you practice strategies for machine learning, the upcoming Quizzes (in Week 1 and Week 2) exercise will present an in-depth scenario and ask how you would act. Consider airplane pilots whose training involves time spent in flight simulators. These flight simulators accelerate the pilots’ learning by allowing them to experience a volume and variety of scenarios that they otherwise may have needed a much longer time to acquire.
+第 1 周和第 2 周的测验会带你走进一个具体的机器学习项目。你需要根据项目进展，判断下一步该怎么做。通过这些情境题，你可以练习如何为机器学习项目制定策略。
 
-The following exercise is a “flight simulator” for machine learning. Rather than you needing to spend years working on a machine learning project before you get to experience certain scenarios, you’ll get to experience them right here.
+飞行员在训练中会使用飞行模拟器。借助模拟器，他们能在短时间内体验各种飞行状况，而在真实飞行中，要积累同样丰富的经验可能需要很长时间。
 
-![image](https://github.com/user-attachments/assets/125695ba-e768-42b1-a3e3-2b9889148268)
+接下来的测验就像一台机器学习的“飞行模拟器”。有些情况，你可能要做上好几年的项目才会遇到。现在，你就可以在这里练习如何应对。
 
+![飞行模拟器](https://github.com/user-attachments/assets/125695ba-e768-42b1-a3e3-2b9889148268)
 
-### Personal note from Andrew:
-I’ve found practicing with scenarios like these to be useful for training PhD students and advanced Deep Learning researchers. This is the first time this type of “airplane simulator” for machine learning strategy has ever been made broadly available. I hope this helps you gain “real experience” with machine learning much faster than even full-time machine learning researchers typically do from work experience.
+### 吴恩达寄语
+
+在指导博士生和资深深度学习研究人员的过程中，我发现这类情境练习很有帮助。这是我们第一次向广大学习者开放这种用于练习机器学习项目策略的“飞行模拟器”。我希望它能帮你更快地积累实战经验，甚至比全职研究人员在日常工作中积累经验的速度还要快。
