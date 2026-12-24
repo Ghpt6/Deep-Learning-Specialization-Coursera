@@ -27,7 +27,7 @@
   ],
   "settings": {
     "python-envs.workspaceSearchPaths": [
-      "./environments/**/.venv"
+      "./environments/*/.venv"
     ],
     "jupyter.notebookFileRoot": "${fileDirname}"
   },
